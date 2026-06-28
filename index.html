@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeonOS Fun System UI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="neonos-shell" aria-label="NeonOS Fun System UI">
+      <section class="device" aria-label="Mobile device">
+        <div class="screen">
+          <header class="status-bar" aria-label="System status">
+            <span id="clock">--:--</span>
+            <div class="status-icons" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </header>
+
+          <section class="home-panel" aria-label="Home">
+            <p id="dateText">Today</p>
+            <div>
+              <h1>NeonOS</h1>
+              <span class="system-badge">Live</span>
+            </div>
+          </section>
+
+          <section class="system-strip" aria-label="System quick glance">
+            <div>
+              <span>Pulse</span>
+              <strong>98%</strong>
+            </div>
+            <div>
+              <span>Focus</span>
+              <strong>On</strong>
+            </div>
+            <div>
+              <span>Glow</span>
+              <strong>Max</strong>
+            </div>
+          </section>
+
+          <section class="drawer" aria-label="App drawer">
+            <div class="drawer-top">
+              <h2>Apps</h2>
+              <span>6</span>
+            </div>
+            <div id="appGrid" class="app-grid"></div>
+          </section>
+
+          <nav class="dock" aria-label="Dock">
+            <button
+              class="dock-icon launch-target"
+              type="button"
+              data-app-name="YouTube"
+              data-mobile-url="https://m.youtube.com/"
+              aria-label="Open YouTube"
+            >
+              <img src="C:/Users/athar/Pictures/Screenshots/yt.png" alt="" />
+              <span>YouTube</span>
+            </button>
+            <button
+              class="dock-icon launch-target"
+              type="button"
+              data-app-name="Netflix"
+              data-mobile-url="https://www.netflix.com/"
+              aria-label="Open Netflix"
+            >
+              <img src="C:/Users/athar/Pictures/Screenshots/nf.png" alt="" />
+              <span>Netflix</span>
+            </button>
+            <button
+              class="dock-icon launch-target"
+              type="button"
+              data-app-name="ChatGPT"
+              data-mobile-url="https://chatgpt.com/"
+              aria-label="Open ChatGPT"
+            >
+              <img src="C:/Users/athar/Pictures/Screenshots/cgpt.png" alt="" />
+              <span>ChatGPT</span>
+            </button>
+            <button
+              class="dock-icon launch-target"
+              type="button"
+              data-app-name="Maps"
+              data-mobile-url="https://www.google.com/maps"
+              aria-label="Open Maps"
+            >
+              <img src="C:/Users/athar/Pictures/Screenshots/maps.png" alt="" />
+              <span>Maps</span>
+            </button>
+          </nav>
+        </div>
+      </section>
+
+      <aside class="side-console" aria-label="Quick control console">
+        <div class="console-card">
+          <p>Quick Control</p>
+          <h2 id="launchTitle">Ready</h2>
+          <span id="launchText">Mobile launcher is standing by.</span>
+          <div class="launch-meter" aria-hidden="true">
+            <i></i>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
